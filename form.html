@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adoption Form - Pet Adoption Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Adoption Application</h2>
+  <h4>Please fill out this form to adopt a pet</h4>
+
+  <p><a href="index.html">Back to Home</a></p>
+
+  <form>
+    <label for="fullname">Users Name:</label>
+    <input type="text" id="fullname"><br><br>
+
+    <label for="password">Create Password:</label>
+    <input type="password" id="password"><br><br>
+
+    <p>What type of pet would you like to adopt? </p>
+    <input type="radio" name="pet" value="dog"> Dog
+    <input type="radio" name="pet" value="cat"> Cat
+    <input type="radio" name="pet" value="rabbit"> Rabbit <br><br>
+
+    <p>Would you like to include any Services:</p>
+    <input type="checkbox" value="training"> Training
+    <input type="checkbox" value="healthcare"> Healthcare <br><br>
+
+    <label for="pets">Choose a Pet:</label>
+    <select id="pets" multiple>
+      <option>Windy - Dog</option>
+      <option>Lulu - Cat</option>
+      <option>Riri - Fish</option>
+      <option>Kiki - Bird</option>
+    </select><br><br>
+
+    <label for="adoption-date">Adoption Date:</label>
+    <input type="date" id="adoption-date"><br><br>
+
+    <input type="submit" value="Submit Adoption Request">
+  </form>
+</body>
+</html>
+
+
+
